@@ -1,0 +1,9 @@
+Android build:
+1) Install Flutter SDK and Android Studio.
+2) Run: flutter doctor
+3) From project root: flutter pub get
+4) Run on device: flutter run
+5) Build release APK: flutter build apk --release
+
+The current environment used to prepare this source package did not have Flutter installed,
+so a compiled APK could not be generated or tested here.
